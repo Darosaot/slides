@@ -27,5 +27,30 @@
     "basedOn": "https://kvistgaard.github.io/slides/ppds/day-2026/",
     "url": "https://darosaot.github.io/slides/ppds-day-2026/",
     "thumbnailUrl": "https://darosaot.github.io/slides/ppds-day-2026/assets/branding/cover.png"
+  },
+  {
+    "slug": "eipa-buying-ai-using-ai-2026",
+    "title": "Buying AI and Using AI in Procurement: Use-Cases",
+    "summary": "From the PPDS data foundations and the Commission proposal to AI agents across the procurement lifecycle, the AI-to-AI tender paradox and how to redesign procurement for an AI-native environment.",
+    "category": "Talks",
+    "event": "EIPA",
+    "eventDate": "2026-11-17",
+    "publishedDate": "2026-12-02",
+    "language": "English",
+    "languageCode": "en",
+    "authors": [
+      "Daniel Arosa Otero"
+    ],
+    "topics": [
+      "Public procurement",
+      "Artificial intelligence",
+      "PPDS"
+    ],
+    "audience": "Public procurement practitioners and policy teams",
+    "slideCount": 33,
+    "format": "PDF + PPTX",
+    "thumbnail": "assets/cover.png",
+    "url": "https://darosaot.github.io/slides/eipa-buying-ai-using-ai-2026/",
+    "thumbnailUrl": "https://darosaot.github.io/slides/eipa-buying-ai-using-ai-2026/assets/cover.png"
   }
 ]
