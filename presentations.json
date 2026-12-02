@@ -49,5 +49,29 @@
     "thumbnail": "assets/cover.png",
     "url": "https://darosaot.github.io/slides/eipa-buying-ai-using-ai-2026/",
     "thumbnailUrl": "https://darosaot.github.io/slides/eipa-buying-ai-using-ai-2026/assets/cover.png"
+  },
+  {
+    "slug": "foro-contratacion-5-0-2024",
+    "title": "Calidad del dato en la contratación pública",
+    "summary": "Por qué importa la calidad del dato, sus dimensiones y su impacto, y cómo se aborda en el Espacio Europeo de Datos de Contratación Pública, con ejemplos de los problemas más frecuentes.",
+    "category": "Talks",
+    "event": "III Foro Anual Contratación Pública 5.0, Costa Rica",
+    "eventDate": "2024-11-29",
+    "publishedDate": "2026-12-02",
+    "language": "Spanish",
+    "languageCode": "es",
+    "authors": [
+      "Daniel Arosa Otero"
+    ],
+    "topics": [
+      "Public procurement",
+      "Data quality"
+    ],
+    "audience": "Profesionales y responsables de contratación pública",
+    "slideCount": 13,
+    "format": "PDF",
+    "thumbnail": "assets/cover.png",
+    "url": "https://darosaot.github.io/slides/foro-contratacion-5-0-2024/",
+    "thumbnailUrl": "https://darosaot.github.io/slides/foro-contratacion-5-0-2024/assets/cover.png"
   }
 ]
