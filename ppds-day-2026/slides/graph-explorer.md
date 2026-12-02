@@ -1,0 +1,1 @@
+<!-- .slide: data-background-iframe="https://api.public-procurement-data-space.europa.eu/data-explorer/graph-explorer" data-background-interactive data-preload data-background-crop-top="317, 233 below 1140, 229 below 996, 225 below 961" -->

@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "ppds-day-2026",
+    "title": "New possibilities in the PPDS",
+    "summary": "A guided tour from the PPDS data flow to dashboards, discovery tools, SPARQL, graph exploration and grounded AI use cases.",
+    "category": "Talks",
+    "event": "PPDS Day 2026",
+    "eventDate": "2026-12-01",
+    "publishedDate": "2026-11-26",
+    "language": "English",
+    "languageCode": "en",
+    "authors": [
+      "Daniel Arosa Otero",
+      "Ivo Velitchkov"
+    ],
+    "topics": [
+      "Public procurement",
+      "Linked data",
+      "SPARQL",
+      "Artificial intelligence"
+    ],
+    "audience": "Procurement data practitioners and policy teams",
+    "slideCount": 19,
+    "format": "Reveal.js",
+    "thumbnail": "assets/branding/cover.png",
+    "featured": true,
+    "basedOn": "https://kvistgaard.github.io/slides/ppds/day-2026/",
+    "url": "https://darosaot.github.io/slides/ppds-day-2026/",
+    "thumbnailUrl": "https://darosaot.github.io/slides/ppds-day-2026/assets/branding/cover.png"
+  }
+]

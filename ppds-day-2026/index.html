@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New possibilities in the PPDS</title>
+<meta name="description" content="PPDS Day 2026 presentation on data architecture, dashboards, exploration tools, SPARQL, and artificial intelligence.">
+<link rel="canonical" href="https://darosaot.github.io/slides/ppds-day-2026/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="New possibilities in the PPDS">
+<meta property="og:description" content="PPDS Day 2026: data architecture, dashboards, exploration tools, SPARQL, and AI.">
+<meta property="og:url" content="https://darosaot.github.io/slides/ppds-day-2026/">
+<meta property="og:image" content="https://darosaot.github.io/slides/ppds-day-2026/assets/branding/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="New possibilities in the PPDS — PPDS Day 2026 presentation">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@id": "https://darosaot.github.io/slides/ppds-day-2026/",
+  "@type": "PresentationDigitalDocument",
+  "name": "New possibilities in the PPDS",
+  "description": "PPDS Day 2026 presentation on data architecture, dashboards, exploration tools, SPARQL, and artificial intelligence.",
+  "url": "https://darosaot.github.io/slides/ppds-day-2026/",
+  "datePublished": "2026-11-26",
+  "inLanguage": "en",
+  "author": [
+    {"@type": "Person", "name": "Daniel Arosa Otero"},
+    {"@id": "https://velitchkov.eu/#me", "@type": "Person", "name": "Ivo Velitchkov"}
+  ],
+  "image": "https://darosaot.github.io/slides/ppds-day-2026/assets/branding/cover.png",
+  "isBasedOn": "https://kvistgaard.github.io/slides/ppds/day-2026/"
+}
+</script>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="vendor/reveal/dist/reset.css">
+<link rel="stylesheet" href="vendor/reveal/dist/reveal.css">
+<link rel="stylesheet" href="vendor/reveal/dist/theme/white.css">
+<link rel="stylesheet" href="vendor/reveal/prism/themes/github.css">
+<link rel="stylesheet" href="vendor/reveal/css/custom5.css">
+<link rel="stylesheet" href="vendor/reveal/css/figures.css">
+<link rel="stylesheet" href="styles/presentation.css">
+<link rel="stylesheet" href="styles/reveal-layout.css?v=20261127-arrows">
+</head>
+<body>
+<div class="reveal"><div class="slides">
+<section id="intro" class="slide blue title-slide" data-title="New possibilities in the PPDS">
+<div class="left-rule"></div>
+<div class="slide-pad">
+<img alt="European Commission" class="ec-top" src="assets/branding/ec-header.png"/>
+<div class="title-block">
+<div class="kicker">PPDS Day 2026</div>
+<h1>New possibilities<br/>in the PPDS</h1>
+<div class="subtitle">From monitoring to discovery, querying and graph exploration</div>
+<div class="chips"><span class="chip">Data Catalogue</span><span class="chip">Dashboard</span><span class="chip">Graph Explorer</span><span class="chip">Query Service</span></div>
+</div>
+<div class="meta"><b>1 December 2026</b><br/>15:30–17:30 · Main room<br/><span style="color:#FFC400">Live demos + discussion</span></div>
+</div>
+
+<div class="page-no">1</div>
+<aside class="notes"><b>Timing: 1 min</b><br/>Open quickly: this is a 50-minute tour from the PPDS data flow to two dashboard demonstrations, Ivo's tools and SPARQL concepts, and David's AI use cases.<br/><br/><b>[Sources]</b> PPDS Day 2026 presentation; PPDS official analytics gateway.</aside>
+</section>
+<section id="data-flow" class="markdown-slide" data-title="PPDS data flow" data-markdown="slides/data-flow.md" data-separator-notes="^Note:"></section>
+<section id="service-architecture" class="slide" data-title="PPDS service architecture">
+<div class="left-rule blue"></div><div class="slide-pad">
+<h2>Four doors into the PPDS</h2><div style="height:3px;background:var(--blue);margin-top:14px"></div>
+<p style="margin-top:24px;max-width:1100px">The services answer different levels of the same question: <b>monitor</b> the market, <b>discover</b> the available data, <b>interrogate</b> it precisely, or <b>navigate</b> the relationships behind a procurement procedure.</p>
+<div class="tool-grid">
+<div class="tool-card" data-jump="4"><div class="tool-icon"><svg viewbox="0 0 40 40"><ellipse cx="20" cy="9" rx="14" ry="5"></ellipse><path d="M6 9v10c0 3 6 5 14 5s14-2 14-5V9M6 19v10c0 3 6 5 14 5s14-2 14-5V19"></path></svg></div><div class="verb">Discover</div><h3>Data Catalogue</h3><p>Find datasets, publishers, formats and metadata; understand what exists before analysing it.</p></div>
+<div class="tool-card" data-jump="5"><div class="tool-icon"><svg viewbox="0 0 40 40"><path d="M6 31V18M16 31V11M26 31V22M36 31V6"></path><path d="M3 34h35"></path></svg></div><div class="verb">Monitor</div><h3>Dashboard</h3><p>Indicators, trends, maps and visual reports for fast monitoring and policy analysis.</p></div>
+<div class="tool-card" data-jump="7"><div class="tool-icon"><svg viewbox="0 0 40 40"><circle cx="8" cy="20" r="4"></circle><circle cx="20" cy="8" r="4"></circle><circle cx="32" cy="20" r="4"></circle><circle cx="20" cy="32" r="4"></circle><path d="M11 17l6-6M23 11l6 6M29 23l-6 6M17 29l-6-6"></path></svg></div><div class="verb">Navigate</div><h3>Graph Explorer</h3><p>Follow notices, procedures, buyers, suppliers and their relationships in an interactive graph view.</p></div>
+<div class="tool-card" data-jump="8"><div class="tool-icon"><svg viewbox="0 0 40 40"><path d="M15 8L5 20l10 12M25 8l10 12-10 12M23 5l-6 30"></path></svg></div><div class="verb">Interrogate</div><h3>Query Service</h3><p>Start with prepared templates or create custom SPARQL queries for precise analytical questions.</p></div>
+</div>
+</div><img alt="European Commission" class="ec-logo" src="assets/branding/ec-logo.png"/><div class="page-no">2</div>
+<aside class="notes"><b>Timing: 3 min</b><br/>Use this as the map of the session. Ask which of the four access modes is closest to how the audience works today, then move immediately into the live tools.<br/><br/><b>[Sources]</b> User-provided PPDS Day 2026 deck, slides describing Dashboard, Data Catalogue, Query Service and Graph Explorer.</aside>
+</section>
+<section id="data-explorer" class="markdown-slide" data-title="Data Explorer — one integrated workspace" data-markdown="slides/data-explorer.md?v=20261127-focus" data-separator-notes="^Note:"></section>
+<section id="data-catalogue" class="markdown-slide" data-title="Data Catalogue" data-markdown="slides/data-catalogue.md" data-separator-notes="^Note:"></section>
+<section id="clean-vehicles" class="slide dashboard-iframe-slide" data-title="Clean vehicles dashboard">
+<iframe allow="fullscreen; clipboard-read; clipboard-write" src="https://api.public-procurement-data-space.europa.eu/superset/dashboard/p/23RBJKmXyvO/" loading="eager" fetchpriority="high" referrerpolicy="strict-origin-when-cross-origin" title="Clean vehicles dashboard"></iframe>
+<aside class="notes"><b>Timing: 5 min</b><br/>Start with the available dashboard: pick one indicator, change one or two filters, and show how the dashboard helps identify a signal worth investigating.<br/><br/><b>[Sources]</b> PPDS dashboard permalink supplied by the user.</aside>
+</section>
+<section id="working-dashboard" class="slide dashboard-link-slide" data-title="Dashboard — work in progress">
+<div class="slide-pad"><div class="dashboard-link-card">
+<div class="kicker">Dashboard demo 02 · In development</div>
+<h2>Dashboard — work in progress</h2>
+<p>Open the working dashboard directly in Superset.</p>
+<a class="dashboard-url" href="https://api.public-procurement-data-space.europa.eu/superset/dashboard/p/LyvQXN0JEaM/" rel="noopener noreferrer" target="_blank">https://api.public-procurement-data-space.europa.eu/superset/dashboard/p/LyvQXN0JEaM/</a>
+<a class="dashboard-open-button" href="https://api.public-procurement-data-space.europa.eu/superset/dashboard/p/LyvQXN0JEaM/" rel="noopener noreferrer" target="_blank">Open working dashboard ↗</a>
+<div class="dashboard-note">Requires user login · shown as an active development item, not a final product.</div>
+</div></div>
+<aside class="notes"><b>Timing: 3 min</b><br/>Frame this clearly as work in progress. It requires user login and should not be presented as a finished, publicly available product. Use the external link if the embedded view is blocked.<br/><br/><b>[Sources]</b> PPDS dashboard permalink supplied by the user.</aside>
+</section>
+<section id="graph-explorer" class="markdown-slide" data-title="Graph Explorer" data-markdown="slides/graph-explorer.md" data-separator-notes="^Note:"></section>
+<section id="query-service" class="markdown-slide" data-title="Query Service" data-markdown="slides/query-service.md?v=20261127-ted" data-separator-notes="^Note:"></section>
+<section id="sparql-editor" class="markdown-slide" data-title="SPARQL editor — a precise question" data-markdown="slides/sparql-editor.md?v=20261127-query"data-separator-notes="^Note:"></section>
+<section id="sparql-lego" class="markdown-slide" data-title="SPARQL is like assembling Lego blocks" data-markdown="slides/sparql-lego.md" data-separator-notes="^Note:"></section>
+<section id="query-options" class="markdown-slide" data-title="Query Service user options" data-markdown="slides/query-options.md" data-separator-notes="^Note:"></section>
+<section id="sparql-resources" class="markdown-slide" data-title="More SPARQL resources" data-markdown="slides/sparql-resources.md?v=20261127-break" data-separator-notes="^Note:"></section>
+<section id="future-ai" class="slide ai-transition-slide" data-title="The future of PPDS">
+<div class="transition-rule"></div>
+<div class="transition-copy">
+<div class="transition-kicker">Next chapter</div>
+<h2>The future of PPDS</h2>
+<p>Integrating Artificial Intelligence</p>
+</div>
+<div class="page-no">14</div>
+<aside class="notes"><b>Timing: 30 sec</b><br/>Use this transition to make the shift into David's artificial-intelligence section explicit.</aside>
+</section>
+<section id="semantics-ai" class="slide source-slide hybrid-ai" data-title="Why semantics matters for AI">
+<img alt="Gartner quotations about semantics and AI-ready data" class="source-slide-img" decoding="sync" fetchpriority="high" loading="eager" src="assets/ai/semantics.png"/>
+<div class="ai15-yellow-cover"></div>
+<div class="ai-editable ai15-card one"><blockquote>Semantics at the core must be adopted as the strategic imperative of the modern D&amp;A operating model, shifting semantics from an afterthought to the critical foundation required for building robust, interoperable, reliable and scalable AI systems.</blockquote><cite><b>Gartner research</b><br/><a href="https://www.gartner.com/doc/reprints?id=1-2NG2O8OU&amp;ct=260529&amp;st=sb" target="_blank" rel="noopener noreferrer">Top Trends in D&amp;A for 2026</a></cite></div>
+<div class="ai-editable ai15-card two"><blockquote>By 2027, organizations that prioritize <b>semantics in AI-ready data</b> will increase their agentic AI accuracy by up to <b>80%</b> and reduce costs by up to <b>60%</b>.</blockquote><cite><b>Gartner prediction</b><br/><a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-says-lack-of-semantics-causes-inaccurate-artificial-intelligence-agents-and-wasted-spending" target="_blank" rel="noopener noreferrer">Press release, 11 May 2026</a></cite></div>
+<div class="ai-page-cover"></div><div class="ai-page">15</div>
+<aside class="notes"><b>Timing: 1.5 min</b><br/>Use the quotations to establish why semantics matters for AI: shared meaning improves reliability and reduces the need for the model to infer the meaning of procurement data.<br/><br/><b>[Sources]</b> Gartner Top Trends in Data and Analytics for 2026; Gartner press release, 11 May 2026; user-provided PPDS breakout-session deck, slide 11.</aside>
+</section>
+<section id="ai-in-ppds" class="slide source-slide hybrid-ai" data-title="Artificial Intelligence in the PPDS">
+<img alt="PPDS artificial intelligence benefits slide artwork" class="source-slide-img" decoding="sync" fetchpriority="high" loading="eager" src="assets/ai/ai-benefits.png"/>
+<div class="ai-title-left-cover"></div><div class="ai-title-rule"></div>
+<div class="ai16-title-cover"></div>
+<h2 class="ai-editable ai16-title">Artificial Intelligence in the PPDS</h2>
+<div class="ai-editable ai16-card c1"><h3>The AI understands what the data means</h3><p>Concepts and their relationships are defined explicitly, so the AI doesn't have to guess what a field or a value means.</p></div>
+<div class="ai-editable ai16-card c2"><h3>Fewer hallucinations</h3><p>Answers come from structured, verified facts rather than the model's general knowledge.</p></div>
+<div class="ai-editable ai16-card c3"><h3>More accurate queries</h3><p>The ontology guides the AI to build correct queries and can automatically reject ones that don't make sense.</p></div>
+<div class="ai-editable ai16-card c4"><h3>It can answer complex questions</h3><p>Explicit links between buyers, procedures, lots and winners let the AI connect information across many records.</p></div>
+<div class="ai-editable ai16-card c5"><h3>Answers can be explained</h3><p>Each answer can be traced back to its source data and the logic behind it, so people can check and trust it.</p></div>
+<div class="ai-page-cover"></div><div class="ai-page">16</div>
+<aside class="notes"><b>Timing: 2 min</b><br/>Explain how the PPDS ontology gives AI systems explicit concepts and relationships. Connect each benefit to grounded, traceable answers rather than general model knowledge.<br/><br/><b>[Sources]</b> User-provided PPDS breakout-session deck, slide 12.</aside>
+</section>
+<section id="chatbot" class="slide source-slide hybrid-ai" data-title="AI use case — Chatbot">
+<img alt="PPDS chatbot dashboard and response artwork" class="source-slide-img" decoding="sync" fetchpriority="high" loading="eager" src="assets/ai/chatbot.png"/>
+<div class="ai-title-left-cover"></div><div class="ai-title-rule"></div>
+<div class="ai17-cover"></div><h2 class="ai-editable ai17-title">Use case: Chatbot</h2>
+<div class="ai-editable ai17-bullets"><div class="ai17-bullet">Query PPDS data with<br/><strong>natural language</strong></div><div class="ai17-bullet">Low hallucination:<br/>deterministic due to<br/>conversion to SPARQL</div></div>
+<div class="ai-page-cover"></div><div class="ai-page">17</div>
+<aside class="notes"><b>Timing: 2.5 min</b><br/>Show the chatbot example as a natural-language entry point to PPDS data. Stress that the system converts the question into SPARQL and should expose the query, filters and source data behind the answer.<br/><br/><b>[Sources]</b> User-provided PPDS breakout-session deck, slide 13.</aside>
+</section>
+<section id="fraud-detection" class="slide source-slide hybrid-ai" data-title="AI use case — Fraud detection">
+<img alt="Fraud detection chart artwork" class="source-slide-img" decoding="sync" fetchpriority="high" loading="eager" src="assets/ai/fraud-detection.png"/>
+<div class="ai-title-left-cover"></div><div class="ai-title-rule"></div>
+<div class="ai18-cover"></div><div class="ai18-title-cover"></div><h2 class="ai-editable ai18-title">Use case: Fraud detection</h2>
+<div class="ai-editable ai18-bullets"><div class="ai18-bullet">Automatic identification of<br/>suspicious patterns</div><div class="ai18-bullet">Reporting to the MS about<br/>their activity</div><div class="ai18-bullet">E.g., in Spain there is a peak<br/>of contracts just under the<br/>threshold that requires<br/>competition (15K €)</div></div>
+<div class="ai-page-cover"></div><div class="ai-page">18</div>
+<a aria-label="Source article for the Spanish contract-threshold analysis" class="source-slide-link" href="https://civio.es/contratacion/2020/01/29/la-invasion-de-los-contratos-menores-de-14-dot-999-99eu/" rel="noopener noreferrer" style="left:1170px;top:696px;width:170px;height:32px" target="_blank"></a>
+<aside class="notes"><b>Timing: 2 min</b><br/>Use the threshold pattern as an example of anomaly detection that can prompt expert review. A signal supports investigation; it does not establish fraud by itself.<br/><br/><b>[Sources]</b> User-provided PPDS breakout-session deck, slide 14; Civio analysis linked in the source slide.</aside>
+</section>
+<section id="feedback" class="slide yellowTop" data-title="Feedback and questions">
+<div class="left-rule blue" style="height:310px"></div>
+<div class="feedback-title">Questions + feedback</div><div class="feedback-sub">What should the next PPDS services help you do?</div>
+<div class="feedback-bottom">
+<div class="feedback-q"><b>1 · Use tomorrow</b>Which of the four services would you actually use in your work?</div>
+<div class="feedback-q"><b>2 · Still missing</b>What procurement question can you still not answer with the PPDS?</div>
+<div class="feedback-q"><b>3 · Prioritise next</b>Which data source, feature or AI-enabled use case should be prioritised?</div>
+<div class="qrbox"><img alt="QR code to PPDS feedback" src="assets/feedback/qr-code.png"/><div><b>PPDS feedback channel</b><br/>Scan to open Change Requests &amp; Feedback</div></div>
+</div>
+
+<img alt="European Commission" class="ec-logo" src="assets/branding/ec-logo.png"/>
+<div class="footer-note">© European Union 2026 · PPDS feedback channel: code.europa.eu/eproc/ppds/crs</div><div class="page-no">18</div>
+<aside class="notes"><b>Timing: 11 min</b><br/>Use the three prompts to structure the discussion and leave most of this time for audience questions and feedback. Capture concrete requests for data sources, usability improvements and future use cases.<br/><br/><b>[Sources]</b> Official PPDS Resources / GitLab feedback channel.</aside>
+</section>
+</div></div>
+<script src="vendor/reveal/dist/reveal.js"></script>
+<script src="vendor/reveal/plugin/notes/notes.js"></script>
+<script src="vendor/reveal/plugin/zoom/zoom.js"></script>
+<script src="vendor/reveal/plugin/markdown/markdown.js"></script>
+<script src="vendor/reveal/plugin/math/math.js"></script>
+<script src="vendor/reveal/prism/prism.js"></script>
+<script src="vendor/reveal/prism/prism-sparql.min.js"></script>
+<script src="vendor/reveal/plugin/remoteSPARQLEditor.js"></script>
+<script src="vendor/reveal/plugin/ppdsSPARQLEditor.js"></script>
+<script src="vendor/reveal/plugin/liveBackground.js?v=20261127-fullscreen"></script>
+<script src="vendor/reveal/plugin/ppdsMenuCallouts.js"></script>
+<script src="vendor/reveal/js/annotations.js"></script>
+<script src="vendor/reveal/js/iframe-fragments.js"></script>
+<script src="scripts/presentation.js?v=20261127-arrows"></script>
+</body></html>

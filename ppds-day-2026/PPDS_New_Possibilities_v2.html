@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="refresh" content="0; url=index.html">
+  <title>PPDS Day 2026 presentation</title>
+  <script>
+    const slides = [
+      'intro', 'data-flow', 'service-architecture', 'data-explorer',
+      'clean-vehicles', 'working-dashboard', 'data-catalogue',
+      'query-service', 'graph-explorer', 'sparql-editor', 'sparql-lego',
+      'query-options', 'sparql-resources', 'future-ai', 'semantics-ai',
+      'ai-in-ppds', 'chatbot', 'fraud-detection', 'feedback'
+    ];
+    const oldSlide = /^#s(\d+)$/i.exec(location.hash);
+    const hash = oldSlide ? '#/' + (slides[Number(oldSlide[1]) - 1] || 'intro') : location.hash;
+    location.replace('index.html' + location.search + hash);
+  </script>
+</head>
+<body>
+  <p><a href="index.html">Open the current presentation</a></p>
+</body>
+</html>
